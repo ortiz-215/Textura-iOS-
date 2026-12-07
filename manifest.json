@@ -1,0 +1,26 @@
+{
+  "type": "studio",
+  "character": "ignis",
+  "edition": "ffth",
+  "platform": "ios",
+  "picks": {
+    "Effect": [
+      "effect_tulen_53ea535f"
+    ]
+  },
+  "set": "set_tulen_288c6617",
+  "voice": {
+    "mode": "none"
+  },
+  "baseVfx": "off",
+  "skipVfx": false,
+  "ingameFist": false,
+  "user": "ogbhagwan",
+  "created": "2026-12-06 22:19:01",
+  "items": [
+    {
+      "id": "effect_tulen_53ea535f",
+      "name": "Tulen"
+    }
+  ]
+}
